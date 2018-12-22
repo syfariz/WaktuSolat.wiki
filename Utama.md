@@ -1,0 +1,2 @@
+**Assalamualaikum & Selamat Datang ke WaktuSolat**
+![](![](https://www.google.com/maps/uv?hl=en&pb=!1s0x31cc527ec7366823%3A0xd59cd5f00940bc42!2m22!2m2!1i80!2i80!3m1!2i20!16m16!1b1!2m2!1m1!1e1!2m2!1m1!1e3!2m2!1m1!1e5!2m2!1m1!1e4!2m2!1m1!1e6!3m1!7e115!4shttps%3A%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipMfGNvBlXA97mc3MMQ6oWH081eyCST1GxaBs8GL%3Dw260-h175-n-k-no!5smasjid%20negeri%20shah%20alam%20-%20Google%20Search&imagekey=!1e10!2sAF1QipMMu_NCh3N10gWZ6et80B1r2u3V9asJt2d4J3Jb#))
